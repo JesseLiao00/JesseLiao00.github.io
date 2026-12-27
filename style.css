@@ -133,42 +133,28 @@ h1 span {
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 10px;
+  gap: 12px;
   margin-top: 26px;
-}
-
-.profile-links span {
-  display: none;
 }
 
 .profile-links a {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 7px 15px;
-  border-radius: 999px;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
   border: 1px solid var(--border-strong);
   background: var(--surface);
   color: var(--ink);
-  font-family: var(--font-display);
-  font-size: 0.88rem;
-  font-weight: 500;
-}
-
-.profile-links a::after {
-  content: "↗";
-  font-size: 0.78rem;
-  color: var(--ink-subtle);
+  transition: color 0.16s ease, border-color 0.16s ease, background-color 0.16s ease, transform 0.16s ease;
 }
 
 .profile-links a:hover {
   background: var(--accent-soft);
   border-color: rgba(37, 78, 219, 0.4);
   color: var(--accent);
-}
-
-.profile-links a:hover::after {
-  color: var(--accent);
+  transform: translateY(-1px);
 }
 
 /* ===== Sections ===== */
